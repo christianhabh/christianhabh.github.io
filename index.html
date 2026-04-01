@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Skat-Reizrechner</title>
+    <link rel="icon" type="image/ico" href="img/icon.ico">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+    <h1>Skat-Reizrechner</h1>
+    <h4>Für ein französisches/deutsches Blatt</h4>
+
+    <br>
+
+    <p>Welches Spiel möchtest du spielen? <br>Klicke an.</p>
+
+    <input type="radio" id="spielKreuzBtn" name="spiel">
+    <label for="spielKreuzBtn">Kreuz</label>
+    <br>
+    <input type="radio" id="spielPikBtn" name="spiel">
+    <label for="spielPikBtn">Pik/Laub/Grün</label>
+    <br>
+    <input type="radio" id="spielHerzBtn" name="spiel">
+    <label for="spielHerzBtn">Herz</label>
+    <br>
+    <input type="radio" id="spielKaroBtn" name="spiel">
+    <label for="spielKaroBtn">Karo/Schellen</label>
+    <br>
+    <input type="radio" id="spielNullBtn" name="spiel">
+    <label for="spielNullBtn">Null</label>
+    <br>
+    <input type="radio" id="spielGrandBtn" name="spiel">
+    <label for="spielGrandBtn">Grand</label>
+
+    <br><br>
+
+    <div id="optionenNormal">
+        <p>Welche Buben hast du? <br>Klicke an.</p>
+
+        <input type="checkbox" id="bubeKreuzBtn">
+        <label for="bubeKreuzBtn">Kreuz</label>
+        <br>
+        <input type="checkbox" id="bubePikBtn">
+        <label for="bubePikBtn">Pik/Laub/Grün</label>
+        <br>
+        <input type="checkbox" id="bubeHerzBtn">
+        <label for="bubeHerzBtn">Herz</label>
+        <br>
+        <input type="checkbox" id="bubeKaroBtn">
+        <label for="bubeKaroBtn">Karo/Schellen</label>
+
+        <br><br>
+
+        <p>Möchtest du Hand und/oder Schneider spielen? <br>Klicke ggf. an.</p>
+
+        <input type="checkbox" id="handBtn">
+        <label for="handBtn">Hand</label>
+
+        <input type="checkbox" id="schneiderBtn">
+        <label for="schneiderBtn">Schneider</label>
+    </div>
+
+    <div id="optionenNull">
+        <p>Möchtest du Hand und/oder Ouvert spielen? <br>Klicke ggf. an</p>
+
+        <input type="checkbox" id="nullHandBtn">
+        <label for="nullHandBtn">Hand</label>
+
+        <input type="checkbox" id="nullOuvertBtn">
+        <label for="nullOuvertBtn">Ouvert</label>
+    </div>
+
+    <br><br>
+
+    <button id="berechnenBtn">Reizwert<br>berechnen</button>
+
+    <br><br>
+
+    <label id="ergebnisText"></label>
+    <script src="script.js"></script>
+</div>
+</body>
+</html>

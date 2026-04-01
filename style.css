@@ -1,0 +1,48 @@
+body {
+    margin: 0;
+    font-family: "Trebuchet MS", Helvetica, sans-serif;
+    position: relative;
+    z-index: 1;
+}
+
+/* Hintergrund */
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+
+    background-image: url('img/background.jpg');
+    background-size: cover;
+    background-position: center;
+
+    filter: blur(7px);
+    z-index: -1;
+}
+
+/* Inhalt */
+.container {
+    border: groove;
+    text-align: center;
+    color: midnightblue;
+    padding: 10px;
+
+    max-width: 80%;
+    margin: 8% auto;
+
+    background-color: rgba(255, 255, 255, 0.6);
+    border-radius: 15px;
+}
+
+h1{
+    font-style: italic;
+}
+
+#berechnenBtn{
+    font-family: "Trebuchet MS", Helvetica, sans-serif;
+    scale: 120%;
+
+}
+
+#ergebnisText{
+    font-size: 50px;
+}
