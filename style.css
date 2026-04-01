@@ -23,6 +23,7 @@ body::before {
 .container {
     border: groove;
     text-align: center;
+    font-size: 30px;
     color: midnightblue;
     padding: 10px;
 
@@ -44,5 +45,5 @@ h1{
 }
 
 #ergebnisText{
-    font-size: 50px;
+    font-size: 70px;
 }
