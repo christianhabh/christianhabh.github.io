@@ -24,6 +24,7 @@ body::before {
     border: groove;
     text-align: center;
     font-size: 30px;
+    line-height: 1.5;
     color: midnightblue;
     padding: 10px;
 
@@ -40,10 +41,15 @@ h1{
 
 #berechnenBtn{
     font-family: "Trebuchet MS", Helvetica, sans-serif;
-    scale: 120%;
+    scale: 180%;
 
 }
 
 #ergebnisText{
     font-size: 70px;
+}
+
+input[type="radio"],
+input[type="checkbox"] {
+    transform: scale(2);
 }
